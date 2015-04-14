@@ -14,3 +14,13 @@ aus_before_left
 aus_after_left
 aus_before_after
 aus_after_after
+
+Exaple of using actions hooks:
+
+add_action( 'aus_after_post', 'my_function_after_post_full_view' );
+
+function my_function_after_post_full_view() {
+  if ( is_singular() ) {
+    echo '<div class="share-buttons">...</div>';
+  }
+}
