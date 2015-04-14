@@ -1,0 +1,1 @@
+AUS Basic theme on Bootsrap. This theme is for Wordpress. It is a starter theme to create themes for wordpress using bootstrap.
