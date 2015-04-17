@@ -67,12 +67,12 @@ add_settings_field(
 );
 ```
 Supported field types:
-radio - radio buttons list
-textarea - wordpress visual editor
-select - simple custom select field
-categories (alias: cats) - lists wordpress categories
-thumbnails - lists wordpress standart and custom image sizes in select field
-image - image upload field
-checkbox - check box field
-email - simple email field
-text - simple text field
+- radio - radio buttons list
+- textarea - wordpress visual editor
+- select - simple custom select field
+- categories (alias: cats) - lists wordpress categories
+- thumbnails - lists wordpress standart and custom image sizes in select field
+- image - image upload field
+- checkbox - check box field
+- email - simple email field
+- text - simple text field
