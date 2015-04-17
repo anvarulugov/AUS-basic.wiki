@@ -15,6 +15,7 @@ add_settings_field(
 		'id' => 'logo_img',
 		'type' => 'image',
 		'description' => __( 'Insert image url or upload', 'aus-basic' ),
+		'atts' => array( 'style' => 'width:auto;')
 	)
 );
 ```
@@ -49,3 +50,29 @@ add_settings_field(
 	)
 );
 ```
+To insert radio buttons list:
+```
+add_settings_field(
+	'show_logo',
+	__( 'Show logo', 'themeslug' ),
+	array( $this, 'input'),
+	$this->theme_slug . '_theme_options',
+	$this->theme_slug . '_theme_settings_section',
+	array(
+		'id' => 'show_logo',
+		'type' => 'radio',
+		'description' => __( 'Show logo description', 'themeslug' ),
+		'options' => array( 'on' => 'Yes', 'off' => 'No'),
+	)
+);
+```
+Supported field types:
+radio - radio buttons list
+textarea - wordpress visual editor
+select - simple custom select field
+categories (alias: cats) - lists wordpress categories
+thumbnails - lists wordpress standart and custom image sizes in select field
+image - image upload field
+checkbox - check box field
+email - simple email field
+text - simple text field
