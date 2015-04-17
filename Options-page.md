@@ -1,4 +1,4 @@
-# Options API
+### Options API
 
 You can easily add custom option fields using wordpress standart add_settings_field() function.
 You can check some examples below:
