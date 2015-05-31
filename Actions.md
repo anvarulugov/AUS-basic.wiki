@@ -12,8 +12,8 @@ In theme files there several action hooks called. You may use theme to execute y
 - aus_after_right
 - aus_before_left
 - aus_after_left
-- aus_before_after
-- aus_after_after
+- aus_before_footer
+- aus_after_footer
 
 Exaple of using actions hooks:
 ```
